@@ -1,0 +1,141 @@
+row_id,employee_name,role,previous_employer,region,channel,hire_date,term_date
+R0001,Parker Brook,Hospice Aide,Pinecrest Home Health,South,Referral,2026-01-29,
+R0002,Rowan Price,RN Case Manager,Pinecrest Home Health,South,Referral,2025-03-08,2025-11-02
+R0003,Sage Lowe,RN Case Manager,Cedar Ridge Care,North,Job Board,2025-12-19,
+R0004,Quinn Brook,RN Case Manager,Pinecrest Home Health,Central,Job Board,2024-10-11,
+R0005,Parker Shaw,Hospice Aide,Cedar Ridge Care,North,Career Site,2024-12-18,
+R0006,Quinn Price,RN Case Manager,Lakeview Hospice,South,Referral,2024-10-27,2025-01-19
+R0007,Casey Brook,LPN,Cedar Ridge Care,Central,Referral,2025-05-10,2025-03-02
+R0008,Emery Lowe,Hospice Aide,Lakeview Hospice,South,Job Board,2025-01-08,
+R0009,Riley Shaw,LPN,Pinecrest Home Health,Central,Referral,2025-10-12,
+R0010,Avery Reyes,RN Case Manager,Pinecrest Home Health,Central,Job Board,2024-08-12,
+R0011,Parker Ortiz,RN Case Manager,Lakeview Hospice,South,Career Site,2024-08-04,2024-10-20
+R0012,Morgan Vance,RN Case Manager,Lakeview Hospice,South,Career Site,2026-07-25,2026-08-17
+R0013,Taylor Ortiz,RN Case Manager,Pinecrest Home Health,North,Job Board,2026-02-03,
+R0014,Emery Kim,Hospice Aide,Pinecrest Home Health,North,Job Board,2026-02-12,2026-09-01
+R0015,Avery Ford,Hospice Aide,Lakeview Hospice,North,Career Site,2025-04-24,
+R0016,Jordan Lowe,LPN,Pinecrest Home Health,North,Agency,2026-02-07,
+R0017,Rowan Vance,Hospice Aide,Lakeview Hospice,North,Referral,2026-01-09,2026-02-16
+R0018,Quinn Vance,Hospice Aide,Pinecrest Home Health,South,Career Site,2025-10-16,
+R0019,Morgan Reyes,RN Case Manager,Cedar Ridge Care,North,Job Board,2025-05-15,
+R0020,Rowan Vance,RN Case Manager,Pinecrest Home Health,South,Agency,2024-03-28,2024-04-10
+R0021,Taylor Reyes,Hospice Aide,Lakeview Hospice,South,Agency,2024-06-18,
+R0022,Quinn Shaw,Hospice Aide,Pinecrest Home Health,Central,Career Site,2024-11-15,
+R0023,Casey Price,RN Case Manager,Cedar Ridge Care,North,Career Site,2024-03-06,
+R0024,Quinn Brook,Hospice Aide,Cedar Ridge Care,North,Job Board,2024-03-01,
+R0025,Sage Price,LPN,Lakeview Hospice,North,Job Board,2024-08-07,
+R0026,Quinn Kim,LPN,Lakeview Hospice,Central,Job Board,2024-07-13,
+R0027,Avery Kim,Hospice Aide,Pinecrest Home Health,Central,Referral,2025-10-31,2025-11-17
+R0028,Morgan Shaw,RN Case Manager,Cedar Ridge Care,North,Career Site,2024-07-13,2025-02-11
+R0029,Avery Brook,RN Case Manager,Lakeview Hospice,North,Job Board,2026-05-26,
+R0030,Riley Kim,RN Case Manager,Lakeview Hospice,Central,Job Board,2024-08-06,2024-08-18
+R0031,Parker Nolan,Hospice Aide,Lakeview Hospice,South,Agency,2026-03-14,
+R0032,Avery Lane,LPN,Lakeview Hospice,North,Referral,2024-10-30,2025-12-01
+R0033,Riley Hale,Hospice Aide,Cedar Ridge Care,North,Job Board,2025-05-29,2025-08-09
+R0034,Jordan Price,RN Case Manager,Cedar Ridge Care,South,Referral,2024-03-10,
+R0035,Rowan Ortiz,LPN,Pinecrest Home Health,North,Referral,2024-03-24,
+R0036,Drew Ortiz,RN Case Manager,Pinecrest Home Health,North,Job Board,2024-09-01,2025-06-01
+R0037,Rowan Reyes,Hospice Aide,Lakeview Hospice,Central,Job Board,2025-07-30,2025-08-13
+R0038,Morgan Vance,LPN,Cedar Ridge Care,South,Agency,2026-06-21,
+R0039,Emery Brook,RN Case Manager,Pinecrest Home Health,Central,Career Site,2026-04-06,
+R0040,Sage Reyes,Hospice Aide,Cedar Ridge Care,Central,Agency,2026-01-30,
+R0041,Avery Brook,Hospice Aide,Cedar Ridge Care,Central,Job Board,2026-05-23,
+R0042,Riley Lane,LPN,Lakeview Hospice,South,Referral,2024-12-07,2025-01-14
+R0043,Parker Vance,Hospice Aide,Pinecrest Home Health,North,Job Board,2024-01-10,
+R0044,Avery Ortiz,RN Case Manager,Lakeview Hospice,South,Job Board,2024-05-31,2025-04-02
+R0045,Sage Lane,RN Case Manager,Cedar Ridge Care,North,Job Board,2024-12-28,2025-02-23
+R0046,Riley Lane,LPN,Cedar Ridge Care,Central,Agency,2026-04-10,
+R0047,Parker Brook,LPN,Pinecrest Home Health,North,Agency,2026-04-10,
+R0048,Morgan Reyes,RN Case Manager,Lakeview Hospice,North,Career Site,2026-04-16,2026-06-04
+R0049,Quinn Ford,Hospice Aide,Pinecrest Home Health,Central,Career Site,2024-12-02,2025-08-21
+R0050,Riley Price,LPN,Pinecrest Home Health,North,Agency,2025-07-03,2026-03-13
+R0051,Sage Nolan,RN Case Manager,Cedar Ridge Care,Central,Job Board,2024-12-19,
+R0052,Emery Lane,Hospice Aide,Pinecrest Home Health,South,Career Site,2024-02-15,2025-03-16
+R0053,Quinn Price,LPN,Pinecrest Home Health,South,Career Site,2025-03-17,
+R0054,Quinn Kim,Hospice Aide,Cedar Ridge Care,Central,Job Board,2024-11-03,
+R0055,Parker Vance,Hospice Aide,Pinecrest Home Health,South,Referral,2025-03-06,
+R0056,Taylor Price,Hospice Aide,Lakeview Hospice,South,Career Site,2026-05-03,
+R0057,Drew Lane,RN Case Manager,Lakeview Hospice,South,Job Board,2025-03-28,2025-06-06
+R0058,Casey Ford,LPN,Cedar Ridge Care,North,Career Site,2025-11-10,
+R0059,Jordan Shaw,LPN,Cedar Ridge Care,South,Referral,2024-02-17,
+R0060,Riley Ford,Hospice Aide,Pinecrest Home Health,North,Career Site,2025-12-14,
+R0061,Rowan Shaw,RN Case Manager,Cedar Ridge Care,South,Job Board,2024-08-12,
+R0062,Emery Nolan,Hospice Aide,Cedar Ridge Care,South,Agency,2024-05-04,
+R0063,Rowan Kim,Hospice Aide,Lakeview Hospice,Central,Agency,2026-07-01,
+R0064,Emery Lowe,Hospice Aide,Cedar Ridge Care,Central,Job Board,2025-05-01,
+R0065,Morgan Ortiz,LPN,Pinecrest Home Health,South,Career Site,2025-03-26,
+R0066,Casey Brook,LPN,Cedar Ridge Care,Central,Referral,2024-08-24,
+R0067,Taylor Price,Hospice Aide,Lakeview Hospice,North,Job Board,2025-03-01,
+R0068,Taylor Kim,Hospice Aide,Pinecrest Home Health,South,Career Site,2024-01-07,2024-02-19
+R0069,Casey Lowe,LPN,Pinecrest Home Health,Central,Job Board,2025-09-09,2025-11-15
+R0070,Riley Shaw,RN Case Manager,Cedar Ridge Care,South,Career Site,2025-11-15,
+R0071,Jordan Ford,LPN,Pinecrest Home Health,North,Referral,2025-02-07,
+R0072,Quinn Ortiz,LPN,Lakeview Hospice,Central,Career Site,2024-09-23,
+R0073,Avery Ortiz,RN Case Manager,Lakeview Hospice,South,Career Site,2024-03-24,
+R0074,Casey Hale,Hospice Aide,Cedar Ridge Care,North,Job Board,2025-10-29,2026-07-02
+R0075,Drew Lane,LPN,Cedar Ridge Care,Central,Referral,2025-11-16,
+R0076,Riley Lowe,RN Case Manager,Cedar Ridge Care,South,Job Board,2026-02-04,
+R0077,Taylor Lane,RN Case Manager,Cedar Ridge Care,North,Agency,2025-08-12,2025-10-04
+R0078,Morgan Ford,Hospice Aide,Pinecrest Home Health,North,Job Board,2025-10-04,
+R0079,Jordan Nolan,Hospice Aide,Pinecrest Home Health,Central,Job Board,2024-12-21,
+R0080,Quinn Ford,LPN,Cedar Ridge Care,South,Agency,2026-04-22,
+R0081,Sage Nolan,LPN,Cedar Ridge Care,Central,Job Board,2026-01-21,
+R0082,Jordan Lowe,LPN,Lakeview Hospice,North,Job Board,2025-08-29,
+R0083,Riley Shaw,RN Case Manager,Lakeview Hospice,Central,Job Board,2025-11-15,2026-08-28
+R0084,Rowan Hale,Hospice Aide,Lakeview Hospice,North,Career Site,2026-06-20,
+R0085,Parker Shaw,Hospice Aide,Cedar Ridge Care,South,Career Site,2025-02-20,
+R0086,Parker Reyes,LPN,Lakeview Hospice,South,Job Board,2024-01-18,
+R0087,Parker Nolan,LPN,Pinecrest Home Health,Central,Career Site,2025-07-20,
+R0088,Quinn Brook,Hospice Aide,Pinecrest Home Health,South,Job Board,2024-11-09,2025-06-15
+R0089,Parker Price,Hospice Aide,Pinecrest Home Health,South,Career Site,2024-08-09,2024-09-18
+R0090,Riley Lowe,RN Case Manager,Lakeview Hospice,South,Agency,2026-05-02,
+R0091,Morgan Lane,RN Case Manager,Pinecrest Home Health,South,Referral,2024-02-16,2024-05-01
+R0092,Drew Ortiz,RN Case Manager,Lakeview Hospice,North,Referral,2024-01-13,
+R0093,Jordan Price,Hospice Aide,Lakeview Hospice,South,Agency,2025-05-04,2026-05-10
+R0094,Casey Brook,Hospice Aide,Cedar Ridge Care,Central,Referral,2026-04-10,
+R0095,Drew Shaw,LPN,Pinecrest Home Health,South,Job Board,2025-09-25,
+R0096,Jordan Reyes,Hospice Aide,Lakeview Hospice,North,Career Site,2025-09-27,
+R0097,Riley Hale,LPN,Lakeview Hospice,Central,Job Board,2024-06-09,
+R0098,Morgan Lane,LPN,Pinecrest Home Health,North,Job Board,2024-10-25,
+R0099,Sage Ford,RN Case Manager,Pinecrest Home Health,Central,Career Site,2024-09-27,2024-12-21
+R0100,Riley Brook,RN Case Manager,Cedar Ridge Care,North,Job Board,2025-10-25,
+R0101,Drew Brook,LPN,Lakeview Hospice,South,Job Board,2026-04-24,2026-06-04
+R0102,Drew Brook,Hospice Aide,Lakeview Hospice,North,Job Board,2026-08-23,
+R0103,Emery Lowe,Hospice Aide,Lakeview Hospice,North,Job Board,2025-09-10,2026-01-18
+R0104,Sage Kim,Hospice Aide,Cedar Ridge Care,Central,Job Board,2025-10-29,
+R0105,Riley Ortiz,LPN,Cedar Ridge Care,South,Job Board,2025-02-22,
+R0106,Avery Shaw,RN Case Manager,Lakeview Hospice,Central,Career Site,2026-08-25,
+R0107,Avery Ford,Hospice Aide,Lakeview Hospice,Central,Career Site,2026-03-02,
+R0108,Emery Shaw,RN Case Manager,Lakeview Hospice,North,Referral,2025-06-14,
+R0109,Drew Brook,RN Case Manager,Lakeview Hospice,South,Job Board,2026-08-07,
+R0110,Rowan Kim,RN Case Manager,Pinecrest Home Health,North,Job Board,2025-12-27,
+R0111,Parker Lowe,Hospice Aide,Cedar Ridge Care,South,Job Board,2024-04-30,
+R0112,Drew Nolan,RN Case Manager,Lakeview Hospice,Central,Career Site,2025-05-09,2025-06-14
+R0113,Jordan Lowe,LPN,Cedar Ridge Care,Central,Agency,2025-06-04,2025-06-26
+R0114,Sage Price,Hospice Aide,Pinecrest Home Health,Central,Career Site,2024-01-03,
+R0115,Rowan Kim,LPN,Cedar Ridge Care,Central,Job Board,2025-05-10,
+R0116,Taylor Hale,LPN,Cedar Ridge Care,South,Agency,2024-09-01,
+R0117,Emery Vance,LPN,Lakeview Hospice,North,Job Board,2026-04-10,
+R0118,Jordan Nolan,LPN,Cedar Ridge Care,North,Job Board,2025-08-27,2026-08-07
+R0119,Drew Lowe,LPN,Pinecrest Home Health,South,Referral,2026-06-10,
+R0120,Taylor Ortiz,Hospice Aide,Pinecrest Home Health,South,Career Site,2024-03-23,2024-06-04
+R0121,Emery Ford,LPN,Lakeview Hospice,North,Agency,2024-02-06,2024-03-12
+R0122,Jordan Shaw,RN Case Manager,Pinecrest Home Health,South,Referral,2024-04-10,
+R0123,Quinn Kim,RN Case Manager,Lakeview Hospice,North,Agency,2024-02-17,2024-12-16
+R0124,Riley Brook,Hospice Aide,Pinecrest Home Health,Central,Career Site,2025-11-29,2025-12-25
+R0125,Casey Shaw,Hospice Aide,Pinecrest Home Health,Central,Job Board,2025-05-24,2025-06-16
+R0126,Morgan Ford,Hospice Aide,Lakeview Hospice,North,Career Site,2024-01-10,2024-03-14
+R0127,Emery Kim,Hospice Aide,Cedar Ridge Care,Central,Job Board,2024-12-19,2025-01-31
+R0128,Jordan Reyes,LPN,Lakeview Hospice,South,Agency,2024-07-22,2024-09-26
+R0129,Emery Kim,LPN,Lakeview Hospice,North,Job Board,2025-12-17,
+R0130,Sage Lane,LPN,Pinecrest Home Health,Central,Agency,2026-03-07,2026-03-18
+R0131,Morgan Ford,Hospice Aide,Cedar Ridge Care,South,Job Board,2024-12-26,
+R0132,Avery Lowe,LPN,Pinecrest Home Health,North,Agency,2025-10-05,
+R0133,Parker Kim,RN Case Manager,Pinecrest Home Health,North,Career Site,2024-05-14,
+R0134,Rowan Lowe,RN Case Manager,Cedar Ridge Care,Central,Job Board,2026-06-16,2026-08-27
+R0135,Jordan Shaw,RN Case Manager,Lakeview Hospice,North,Agency,2024-10-29,2024-12-16
+R0136,Rowan Ortiz,RN Case Manager,Cedar Ridge Care,Central,Agency,2026-01-11,
+R0137,Emery Lowe,Hospice Aide,Cedar Ridge Care,Central,Career Site,2024-05-06,
+R0138,Avery Price,Hospice Aide,Pinecrest Home Health,Central,Agency,2024-04-20,2024-06-24
+R0139,Parker Lowe,Hospice Aide,Pinecrest Home Health,Central,Career Site,2024-03-05,
+R0140,Jordan Brook,RN Case Manager,Cedar Ridge Care,South,Referral,2026-08-26,
